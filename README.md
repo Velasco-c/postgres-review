@@ -4,13 +4,13 @@ Repositorio de práctica orientado al repaso y consolidación de conocimientos e
 
 El contenido está organizado de acuerdo con las principales categorías del lenguaje SQL utilizadas durante el desarrollo de los ejercicios:
 
-* **DDL (Data Definition Language):** definición y modificación de estructuras.
-* **DML (Data Manipulation Language):** inserción y manipulación de información.
-* **DQL (Data Query Language):** consulta, filtrado, agrupación y análisis de información.
+* DDL (Data Definition Language): definición y modificación de estructuras.
+* DML (Data Manipulation Language): inserción y manipulación de información.
+* DQL (Data Query Language): consulta, filtrado, agrupación y análisis de información.
 
 El repositorio está planteado como un espacio de práctica ejecutable. Los scripts contienen directamente las implementaciones realizadas y mantienen una organización progresiva por categoría.
 
-Para ampliar conceptos teóricos y consultar apuntes de referencia sobre PostgreSQL, puede consultarse la [documentación de PostgreSQL en Apuntes-personal](https://github.com/Velasco-c/Apuntes-personal/tree/main/postgres).
+Para ampliar conceptos teóricos y consultar apuntes de referencia sobre PostgreSQL, puede consultarse la documentación de PostgreSQL en Apuntes-personal.
 
 ---
 
@@ -22,17 +22,20 @@ postgres-review/
 │   ├── DDL/
 │   │   ├── 01-review.sql
 │   │   ├── 02-review.sql
-│   │   └── 03-review.sql
+│   │   ├── 03-review.sql
+│   │   └── 04-review.sql
 │   │
 │   ├── DML/
 │   │   ├── 01-review.sql
 │   │   ├── 02-review.sql
-│   │   └── 03-review.sql
+│   │   ├── 03-review.sql
+│   │   └── 04-review.sql
 │   │
 │   └── DQL/
 │       ├── 01-review.sql
 │       ├── 02-review.sql
-│       └── 03-review.sql
+│       ├── 03-review.sql
+│       └── 04-review.sql
 │
 └── README.md
 ```
@@ -47,39 +50,38 @@ La estructura mantiene una separación directa entre definición, manipulación 
 
 Los ejercicios de `database/DDL/` están orientados a la construcción y definición de estructuras de PostgreSQL.
 
-| Ejercicio | Archivo                                       | Enfoque                                                |
-| --------- | --------------------------------------------- | ------------------------------------------------------ |
-| DDL 01    | [`01-review.sql`](database/DDL/01-review.sql) | Definición de estructuras y tipos de datos             |
-| DDL 02    | [`02-review.sql`](database/DDL/02-review.sql) | Modelado de entidades y restricciones                  |
-| DDL 03    | [`03-review.sql`](database/DDL/03-review.sql) | Definición de estructuras orientadas a datos de ventas |
-
----
+| Ejercicio | Archivo         | Enfoque                                                |
+| --------- | --------------- | ------------------------------------------------------ |
+| DDL 01    | `01-review.sql` | Definición de estructuras y tipos de datos             |
+| DDL 02    | `02-review.sql` | Modelado de entidades y restricciones                  |
+| DDL 03    | `03-review.sql` | Definición de estructuras orientadas a datos de ventas |
+| DDL 04    | `04-review.sql` | Definición y modificación de estructuras               |
 
 ### DML
 
 Los ejercicios de `database/DML/` contienen datos utilizados como base para las prácticas posteriores.
 
-| Ejercicio | Archivo                                       | Enfoque                                    |
-| --------- | --------------------------------------------- | ------------------------------------------ |
-| DML 01    | [`01-review.sql`](database/DML/01-review.sql) | Población de datos de estudiantes          |
-| DML 02    | [`02-review.sql`](database/DML/02-review.sql) | Población de autores y libros              |
-| DML 03    | [`03-review.sql`](database/DML/03-review.sql) | Población de datos relacionados con ventas |
+| Ejercicio | Archivo         | Enfoque                                    |
+| --------- | --------------- | ------------------------------------------ |
+| DML 01    | `01-review.sql` | Población de datos de estudiantes          |
+| DML 02    | `02-review.sql` | Población de autores y libros              |
+| DML 03    | `03-review.sql` | Población de datos relacionados con ventas |
+| DML 04    | `04-review.sql` | Manipulación y actualización de datos      |
 
 Los datos de prueba permiten trabajar posteriormente sobre escenarios con suficiente volumen y variedad para aplicar filtros, agrupaciones, relaciones y operaciones de consulta.
-
----
 
 ### DQL
 
 Los ejercicios de `database/DQL/` concentran la mayor variedad de operaciones de consulta del repositorio.
 
-| Ejercicio | Archivo                                       | Enfoque                                                               |
-| --------- | --------------------------------------------- | --------------------------------------------------------------------- |
-| DQL 01    | [`01-review.sql`](database/DQL/01-review.sql) | Consultas, filtros, funciones, operaciones sobre datos y subconsultas |
-| DQL 02    | [`02-review.sql`](database/DQL/02-review.sql) | Relaciones entre tablas, agregaciones y agrupaciones                  |
-| DQL 03    | [`03-review.sql`](database/DQL/03-review.sql) | Funciones de ventana, particiones y CTE                               |
+| Ejercicio | Archivo         | Enfoque                                                               |
+| --------- | --------------- | --------------------------------------------------------------------- |
+| DQL 01    | `01-review.sql` | Consultas, filtros, funciones, operaciones sobre datos y subconsultas |
+| DQL 02    | `02-review.sql` | Relaciones entre tablas, agregaciones y agrupaciones                  |
+| DQL 03    | `03-review.sql` | Funciones de ventana, particiones y CTE                               |
+| DQL 04    | `04-review.sql` | Vistas, procedimientos almacenados y funciones                        |
 
-El conjunto permite trabajar desde consultas básicas hasta operaciones de análisis relacional y procesamiento de resultados mediante funciones de ventana y expresiones comunes de tabla.
+El conjunto permite trabajar desde consultas básicas hasta operaciones de análisis relacional, procesamiento de resultados mediante funciones de ventana y CTE, y creación de objetos programables de PostgreSQL.
 
 ---
 
@@ -117,10 +119,13 @@ PostgreSQL
     ├── String functions
     ├── Date / time operations
     ├── Window functions
-    └── CTE
+    ├── CTE
+    ├── Views
+    ├── Stored procedures
+    └── Functions
 ```
 
-Entre las operaciones practicadas se encuentran también `EXTRACT`, `ILIKE`, `INTERVAL`, `CONCAT`, `ROW_NUMBER()`, `SUM() OVER()`, `PARTITION BY` y `WITH`.
+Entre las operaciones practicadas se encuentran también `EXTRACT`, `ILIKE`, `INTERVAL`, `CONCAT`, `ROW_NUMBER()`, `SUM() OVER()`, `PARTITION BY`, `WITH`, `CREATE VIEW`, `CREATE PROCEDURE` y `CREATE FUNCTION`.
 
 ---
 
@@ -135,6 +140,7 @@ flowchart TD
     C --> D[Datos de prueba]
     D --> E[DQL]
     E --> F[Consultas y análisis]
+    F --> G[Vistas, funciones y procedimientos]
 ```
 
 Esta organización permite construir primero la estructura necesaria, posteriormente disponer de datos sobre los cuales trabajar y finalmente realizar operaciones de consulta y análisis.
@@ -160,8 +166,11 @@ Como resultado de la práctica se consolidaron diferentes niveles de trabajo sob
 * Uso de funciones de ventana para análisis sobre conjuntos de resultados.
 * Utilización de `PARTITION BY` para segmentar resultados.
 * Uso de CTE mediante `WITH` para estructurar consultas complejas.
+* Creación de vistas para encapsular consultas reutilizables.
+* Creación de procedimientos almacenados para ejecutar operaciones sobre datos.
+* Creación de funciones para procesar y retornar resultados.
 
-La progresión de los ejercicios permite pasar de operaciones fundamentales a consultas con mayor capacidad de composición y análisis.
+La progresión de los ejercicios permite pasar de operaciones fundamentales a consultas y objetos de base de datos con mayor capacidad de composición, reutilización y análisis.
 
 ---
 
@@ -218,11 +227,11 @@ Actualmente el repositorio contiene:
 | Métrica             | Valor |
 | ------------------- | ----: |
 | Categorías SQL      |     3 |
-| Ejercicios DDL      |     3 |
-| Ejercicios DML      |     3 |
-| Ejercicios DQL      |     3 |
-| Ejercicios totales  |     9 |
-| Archivos SQL        |     9 |
+| Ejercicios DDL      |     4 |
+| Ejercicios DML      |     4 |
+| Ejercicios DQL      |     4 |
+| Ejercicios totales  |    12 |
+| Archivos SQL        |    12 |
 | Repositorio público |    Sí |
 
 El contenido está orientado exclusivamente a la práctica y revisión de PostgreSQL. La incorporación de nuevos ejercicios puede realizarse manteniendo la misma convención de organización.
@@ -231,16 +240,14 @@ El contenido está orientado exclusivamente a la práctica y revisión de Postgr
 
 ## Relación con documentación de referencia
 
-Los ejercicios se mantienen enfocados en la implementación práctica. Para conceptos, definiciones y material de referencia sobre PostgreSQL, puede consultarse directamente la carpeta correspondiente:
+Los ejercicios se mantienen enfocados en la implementación práctica. Para conceptos, definiciones y material de referencia sobre PostgreSQL, puede consultarse la carpeta correspondiente:
 
-**[Apuntes de PostgreSQL — Apuntes-personal](https://github.com/Velasco-c/Apuntes-personal/tree/main/postgres)**
+**Apuntes de PostgreSQL — Apuntes-personal**
 
 ---
 
 ## Autor
 
-**Carlos Velasco**
+Carlos Velasco
 
 Repositorio público de práctica y revisión de PostgreSQL.
-
-[Repositorio](https://github.com/Velasco-c/postgres-review)
